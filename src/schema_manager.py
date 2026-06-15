@@ -230,7 +230,7 @@ class SchemaManager:
             row["id"] = f"{doc_record.get('record_id', '')}_{test_can or test_orig}"
             row["test_name_canonical"] = test_can
             row["test_name_original"] = test_orig
-            row["test_name"] = test_orig
+            row["test_name"] = test_can if test_can else test_orig
             row["report_details_test_name"] = test_orig
             
             row["result_value"] = test.get("numeric_value")

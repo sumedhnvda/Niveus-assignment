@@ -134,30 +134,61 @@ class TestStandardizer:
                             "unit": row["unit"].strip()
                         })
 
-            # Align using LLM (catches OCR shifts)
+            # 1. Align using LLM (catches OCR shifts)
             llm_alignments = self.llm_client.align_shifted_tests(report_details, standard_tests)
 
+            # 2. Batch LLM fallback for spelling mistakes/truncations not aligned
+            unknown_tests = []
             for test in report_details:
                 raw_name = test.get("test_name", "")
                 raw_name_strip = raw_name.strip()
                 if raw_name_strip in llm_alignments:
+                    continue
+                # See if local rules can map it
+                canonical, method, _ = self.standardize(raw_name)
+                if method == "unknown":
+                    unknown_tests.append(raw_name_strip)
+
+            if unknown_tests:
+                unknown_tests = list(set(unknown_tests))
+                try:
+                    mappings = self.llm_client.standardize_test_names(unknown_tests)
+                    for k, v in mappings.items():
+                        self.canonical_map[k.lower()] = v
+                except Exception as e:
+                    logger.warning(f"Batch LLM test mapping failed: {e}")
+
+            # 3. Final Assignment
+            for test in report_details:
+                raw_name = test.get("test_name", "")
+                raw_name_strip = raw_name.strip()
+                
+                if raw_name_strip in llm_alignments:
                     canonical = llm_alignments[raw_name_strip]
-                    canonical_lower = canonical.lower()
-                    if canonical_lower in self.case_map:
-                        canonical = self.case_map[canonical_lower]
-                    test["canonical_test_name"] = canonical
-                    test["standardization_method"] = "llm_alignment"
-                    test["standardization_confidence"] = 0.85
+                    method = "llm_alignment"
+                    confidence = 0.85
                 else:
                     canonical, method, confidence = self.standardize(raw_name)
-                    test["canonical_test_name"] = canonical
-                    test["standardization_method"] = method
-                    test["standardization_confidence"] = confidence
+                    if method == "unknown":
+                        canonical = raw_name_strip # Fallback to original
+                        
+                canonical_lower = canonical.lower()
+                if canonical_lower in self.case_map:
+                    canonical = self.case_map[canonical_lower]
+
+                test["canonical_test_name"] = canonical
+                test["standardization_method"] = method
+                test["standardization_confidence"] = confidence
         else:
             # No LLM available — use local matching only
             for test in report_details:
                 raw_name = test.get("test_name", "")
                 canonical, method, confidence = self.standardize(raw_name)
+                
+                canonical_lower = canonical.lower()
+                if canonical_lower in self.case_map:
+                    canonical = self.case_map[canonical_lower]
+                    
                 test["canonical_test_name"] = canonical
                 test["standardization_method"] = method
                 test["standardization_confidence"] = confidence

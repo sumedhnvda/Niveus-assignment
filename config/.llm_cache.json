@@ -216,5 +216,20 @@
   "med:clo paris abalamos": "unknown",
   "med:spor 977": "Cefalexin",
   "med:ivset intraflow": "unknown",
-  "med:syringe 10ml": "Unknown"
+  "med:syringe 10ml": "Unknown",
+  "align:62457302ab1fc63ba819805382b07bb3": {
+    "Haemoglobin": "Hemoglobin",
+    "Total WBC Count": "WBC Count",
+    "RBC Count": "RBC Count",
+    "Platelet Count": "Platelet Count",
+    "Neutrophils": "Neutrophils",
+    "Lymphocytes": "Lymphocytes",
+    "Monocytes": "Monocytes",
+    "Eosinophils": "Eosinophils",
+    "Basophils": "Basophils",
+    "CRP Quantitative": "CRP",
+    "ESR": "ESR",
+    "Blood Sugar Fasting": "Blood Sugar Fasting"
+  },
+  "med:syp. platogain": "Iron, Folic Acid, Vitamin B12 Syrup"
 }
