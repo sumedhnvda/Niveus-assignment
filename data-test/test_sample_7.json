@@ -1,0 +1,55 @@
+{
+    "traceId": "test_trace_002_def456",
+    "statusCode": 200,
+    "message": ["Success"],
+    "data": {
+        "responseDetails": [
+            {
+                "classifier": "discharge_summary",
+                "data": {
+                    "admissionDate": "10-Jun-2026",
+                    "age": "28Y6M",
+                    "briefHistory": "Patient presented with high grade fever for 5 days, body aches, headache, decreased appetite and vomiting since 2 days",
+                    "diagnosis": "Dengue Fever with Thrombocytopenia",
+                    "dischargeMedications": [
+                        {"dose": "1 TAB", "frequency": "TDS", "medicine": "Tab Dolo 650", "type": null},
+                        {"dose": "1 TAB", "frequency": "BD", "medicine": "Tab. Emeset", "type": null},
+                        {"dose": "2 TSP", "frequency": "BD", "medicine": "Syp. Platogain", "type": null},
+                        {"dose": "1 SACHET", "frequency": "TDS", "medicine": "ORS Powder", "type": null},
+                        {"dose": "1 TAB", "frequency": "OD", "medicine": "Cap Becosules", "type": null}
+                    ],
+                    "dischargeDate": "14/Jun/2026",
+                    "doctorName": "Dr. Anita Sharma",
+                    "gender": "F",
+                    "generalExaminations": "GC fair, conscious oriented, PR-96/min, BP-100/70mmHg, Temp-99.2F, SpO2-98%, pallor-absent",
+                    "hospitalAddress": "Sector 15, Gurgaon, Haryana",
+                    "hospitalName": "Metro General Hospital",
+                    "medicineInjectionsInvestigation": [
+                        "Inj. NS/RL IV as per protocol",
+                        "Inj. Pan 40mg IV BD",
+                        "Inj PCM 1gm IV SOS",
+                        "Inj. Emeset 4mg IV BD"
+                    ],
+                    "patientName": "Priya Verma",
+                    "postDischargeAdvice": "Increase fluid intake, eat papaya leaf extract, monitor platelet count daily",
+                    "recommendations": "REVIEW AFTER 2 DAYS WITH CBC, DENGUE FOLLOWUP, Plenty of fluids, REST",
+                    "ward": "General Ward - Bed 12",
+                    "courseDuringHospitalisation": ["Platelet count improved from 45000 to 95000", "Fever subsided on Day 3"]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            }
+        ],
+        "correlationId": "test_corr_002",
+        "documentId": "TEST_DOC_002",
+        "metaDetails": [
+            {"key": "claim_no", "value": "TEST-CLM-002"},
+            {"key": "nt_code", "value": "TEST-NT-002"},
+            {"key": "source_system", "value": "ARTEMIS"},
+            {"key": "DestinationIdentifier", "value": "stg-datalake"}
+        ],
+        "status": true,
+        "message": null
+    }
+}

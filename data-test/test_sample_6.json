@@ -1,0 +1,50 @@
+{
+    "traceId": "test_trace_001_abc123",
+    "statusCode": 200,
+    "message": ["Success"],
+    "data": {
+        "responseDetails": [
+            {
+                "classifier": "lab_report",
+                "data": {
+                    "basic_info": {
+                        "uhid": "TEST-UHID-001",
+                        "age": "45 Years",
+                        "bill_date": "15/Jun/2026",
+                        "gender": "Male",
+                        "lab_or_hospital_name": "City Diagnostics Lab",
+                        "patient_name": "Rajesh Kumar",
+                        "reports_date": "15-06-2026"
+                    },
+                    "report_details": [
+                        {"page_no": 0, "range": "13-17", "result": "11.8 g/dL", "test_analytics": "low", "test_name": "Haemoglobin", "unit": "g/dL"},
+                        {"page_no": 0, "range": "4000-10000", "result": "12500 cells/cu.mm", "test_analytics": "high", "test_name": "Total WBC Count", "unit": "cells/cu.mm"},
+                        {"page_no": 0, "range": "4.5-5.5", "result": "4.1 mil/cu.mm", "test_analytics": "low", "test_name": "RBC Count", "unit": "mil/cu.mm"},
+                        {"page_no": 0, "range": "150000-410000", "result": "98000", "test_analytics": "low", "test_name": "Platelet Count", "unit": "cells/cu.mm"},
+                        {"page_no": 0, "range": "40-70", "result": "78", "test_analytics": "high", "test_name": "Neutrophils", "unit": "%"},
+                        {"page_no": 0, "range": "20-40", "result": "15", "test_analytics": "low", "test_name": "Lymphocytes", "unit": "%"},
+                        {"page_no": 0, "range": "02-08", "result": "05", "test_analytics": "normal", "test_name": "Monocytes", "unit": "%"},
+                        {"page_no": 0, "range": "01-04", "result": "01", "test_analytics": "normal", "test_name": "Eosinophils", "unit": "%"},
+                        {"page_no": 0, "range": "00-01", "result": "01", "test_analytics": "normal", "test_name": "Basophils", "unit": "%"},
+                        {"page_no": 1, "range": "0-6", "result": "48.5", "test_analytics": "high", "test_name": "CRP Quantitative", "unit": "mg/L"},
+                        {"page_no": 1, "range": "0-20", "result": "65", "test_analytics": "high", "test_name": "ESR", "unit": "mm/hr"},
+                        {"page_no": 1, "range": "70-110", "result": "245", "test_analytics": "high", "test_name": "Blood Sugar Fasting", "unit": "mg/dL"}
+                    ]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            }
+        ],
+        "correlationId": "test_corr_001",
+        "documentId": "TEST_DOC_001",
+        "metaDetails": [
+            {"key": "claim_no", "value": "TEST-CLM-001"},
+            {"key": "nt_code", "value": "TEST-NT-001"},
+            {"key": "source_system", "value": "FASTTRACK"},
+            {"key": "DestinationIdentifier", "value": "stg-datalake"}
+        ],
+        "status": true,
+        "message": null
+    }
+}

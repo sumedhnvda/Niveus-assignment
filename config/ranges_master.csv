@@ -1,0 +1,41 @@
+test_name,absolute_min,absolute_max,unit
+Hemoglobin,2,25,g/dL
+WBC Count,500,200000,cells/cumm
+RBC Count,1,10,million/cumm
+Platelet Count,5000,3000000,cells/cumm
+Hematocrit,10,70,%
+MCV,50,150,fL
+MCH,15,45,pg
+MCHC,25,40,g/dL
+RDW-CV,8,30,%
+Neutrophils,0,100,%
+Lymphocytes,0,100,%
+Eosinophils,0,100,%
+Monocytes,0,100,%
+Basophils,0,100,%
+SGPT,0,10000,U/L
+SGOT,0,10000,U/L
+Alkaline Phosphatase,0,5000,U/L
+Total Bilirubin,0,50,mg/dL
+Direct Bilirubin,0,30,mg/dL
+Indirect Bilirubin,0,30,mg/dL
+Total Protein,2,15,g/dL
+Albumin,1,7,g/dL
+Globulin,0.5,8,g/dL
+Blood Urea,2,500,mg/dL
+Serum Creatinine,0.1,30,mg/dL
+Uric Acid,0.5,25,mg/dL
+Sodium,100,200,mmol/L
+Potassium,1.5,10,mmol/L
+Chloride,60,150,mmol/L
+Calcium,3,18,mg/dL
+Phosphorus,0.5,15,mg/dL
+Amylase,5,5000,U/L
+Lipase,5,10000,U/L
+CRP,0,500,mg/L
+Blood Sugar Random,20,1000,mg/dL
+ESR,0,150,mm/hr
+MPV,4,20,fL
+NLR,0,50,ratio
+GGT,0,5000,U/L
+eGFR,0,200,mL/min/1.73m2

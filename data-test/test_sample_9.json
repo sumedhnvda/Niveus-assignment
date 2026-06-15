@@ -1,0 +1,80 @@
+{
+    "traceId": "test_trace_004_jkl012",
+    "statusCode": 200,
+    "message": ["Success"],
+    "data": {
+        "responseDetails": [
+            {
+                "classifier": "lab_report",
+                "data": {
+                    "basic_info": {
+                        "uhid": "TEST-UHID-004",
+                        "age": "8Y3M120D",
+                        "bill_date": "2026-06-10",
+                        "gender": "Female",
+                        "lab_or_hospital_name": "Children's Health Lab",
+                        "patient_name": "Aisha Khan",
+                        "reports_date": "11-Jun-2026"
+                    },
+                    "report_details": [
+                        {"page_no": 0, "range": "11.5-15.5", "result": "10.2", "test_analytics": "", "test_name": "Hemoglobin", "unit": "gm%"},
+                        {"page_no": 0, "range": "5000-13000", "result": "15800", "test_analytics": "", "test_name": "TLC", "unit": "cell/cu.mm"},
+                        {"page_no": 0, "range": "1.5-4.5", "result": "3.2 lakhs/cumm", "test_analytics": "", "test_name": "Platelet Count", "unit": "lakhs/cumm"},
+                        {"page_no": 1, "range": "Less than 1:80", "result": "POSITIVE 1:160", "test_analytics": "", "test_name": "Widal Test", "unit": ""},
+                        {"page_no": 1, "range": "Less than 1:80", "result": "1:160", "test_analytics": "", "test_name": "Salmonella Typhi O", "unit": ""},
+                        {"page_no": 1, "range": "Less than 1:80", "result": "1:320", "test_analytics": "", "test_name": "Salmonella Typhi H", "unit": ""},
+                        {"page_no": 2, "range": "", "result": "NEGATIVE", "test_analytics": "", "test_name": "Dengue NS1 Antigen", "unit": ""},
+                        {"page_no": 2, "range": "", "result": "NEGATIVE", "test_analytics": "", "test_name": "Malaria Parasite (MP)", "unit": ""}
+                    ]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            },
+            {
+                "classifier": "discharge_summary",
+                "data": {
+                    "admissionDate": "08-06-2026",
+                    "age": "8Y3M120D",
+                    "briefHistory": "Child brought with high grade fever since 5 days, abdominal pain, loose stools",
+                    "diagnosis": "Enteric Fever (Typhoid) with Dehydration",
+                    "dischargeMedications": [
+                        {"dose": "5ml", "frequency": "BD", "medicine": "Syp Cefixime", "type": null},
+                        {"dose": "5ml", "frequency": "TDS", "medicine": "Syp PCM", "type": null},
+                        {"dose": "1 Sachet", "frequency": "TDS", "medicine": "ORS", "type": null},
+                        {"dose": "5ml", "frequency": "BD", "medicine": "Syp Vizylac", "type": null}
+                    ],
+                    "dischargeDate": "11-06-2026",
+                    "doctorName": "Dr. Meera Joshi",
+                    "gender": "Female",
+                    "generalExaminations": "Conscious, irritable, mild pallor, dry lips, PR-110/min, Temp 101F",
+                    "hospitalAddress": "Anna Nagar, Chennai",
+                    "hospitalName": "Rainbow Children Hospital",
+                    "medicineInjectionsInvestigation": [
+                        "Inj Ceftriaxone 750mg IV BD",
+                        "Inj PCM 250mg IV SOS",
+                        "IV DNS at maintenance rate"
+                    ],
+                    "patientName": "Aisha Khan",
+                    "postDischargeAdvice": "Complete antibiotic course, follow up in 5 days with CBC",
+                    "recommendations": "Soft diet, plenty of fluids, complete medicine course",
+                    "ward": "Pediatric Ward",
+                    "courseDuringHospitalisation": ["Fever broke on Day 2 of antibiotics", "Tolerating oral feeds"]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            }
+        ],
+        "correlationId": "test_corr_004",
+        "documentId": "TEST_DOC_004",
+        "metaDetails": [
+            {"key": "claim_no", "value": "TEST-CLM-004"},
+            {"key": "nt_code", "value": "TEST-NT-004"},
+            {"key": "source_system", "value": "ARTEMIS"},
+            {"key": "DestinationIdentifier", "value": "stg-datalake"}
+        ],
+        "status": true,
+        "message": null
+    }
+}

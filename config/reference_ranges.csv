@@ -1,0 +1,47 @@
+test_name,normal_min,normal_max,unit,gender
+Hemoglobin,13,17,g/dL,Male
+Hemoglobin,12,15,g/dL,Female
+WBC Count,4000,10000,cells/cumm,
+RBC Count,4.5,5.5,million/cumm,Male
+RBC Count,3.8,4.8,million/cumm,Female
+Platelet Count,150000,410000,cells/cumm,
+Hematocrit,40,50,%,Male
+Hematocrit,36,44,%,Female
+MCV,83,101,fL,
+MCH,27,32,pg,
+MCHC,31.5,34.5,g/dL,
+RDW-CV,11.6,14,%,
+Neutrophils,40,70,%,
+Lymphocytes,20,40,%,
+Eosinophils,1,6,%,
+Monocytes,2,8,%,
+Basophils,0,1,%,
+SGPT,0,50,U/L,
+SGOT,17,59,U/L,
+Alkaline Phosphatase,38,126,U/L,
+Total Bilirubin,0,1.2,mg/dL,
+Direct Bilirubin,0,0.3,mg/dL,
+Indirect Bilirubin,0,0.3,mg/dL,
+Total Protein,6.4,8.3,g/dL,
+Albumin,3.5,5,g/dL,
+Globulin,2,3.5,g/dL,
+A/G Ratio,0.9,2,ratio,
+Blood Urea,19,43,mg/dL,
+Serum Creatinine,0.66,1.25,mg/dL,
+Uric Acid,3.5,8.5,mg/dL,Male
+Uric Acid,2.5,7,mg/dL,Female
+eGFR,60,200,mL/min/1.73m2,
+Sodium,135,145,mmol/L,
+Potassium,3.5,5.1,mmol/L,
+Chloride,98,107,mmol/L,
+Calcium,8.4,10.2,mg/dL,
+Phosphorus,2.5,4.5,mg/dL,
+Amylase,30,115,U/L,
+Lipase,23,300,U/L,
+CRP,0,6,mg/L,
+Blood Sugar Random,70,140,mg/dL,
+ESR,0,20,mm/hr,Male
+ESR,0,30,mm/hr,Female
+MPV,8.1,13.9,fL,
+NLR,0.78,3.53,ratio,
+GGT,0,55,U/L,

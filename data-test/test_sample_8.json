@@ -1,0 +1,53 @@
+{
+    "traceId": "test_trace_003_ghi789",
+    "statusCode": 200,
+    "message": ["Success"],
+    "data": {
+        "responseDetails": [
+            {
+                "classifier": "lab_report",
+                "data": {
+                    "basic_info": {
+                        "uhid": "TEST-UHID-003",
+                        "age": "62 yrs",
+                        "bill_date": "",
+                        "gender": "MALE",
+                        "lab_or_hospital_name": "National Reference Lab",
+                        "patient_name": "Suresh Patel",
+                        "reports_date": "12/06/2026"
+                    },
+                    "report_details": [
+                        {"page_no": 0, "range": "0-1.2", "result": "2.8", "test_analytics": "high", "test_name": "Bilirubin Total", "unit": "mg/dL"},
+                        {"page_no": 0, "range": "0-0.3", "result": "1.5", "test_analytics": "high", "test_name": "Bilirubin Direct", "unit": "mg/dl"},
+                        {"page_no": 0, "range": "0-0.9", "result": "1.3", "test_analytics": "high", "test_name": "Bilirubin Indirect", "unit": "mg/dl"},
+                        {"page_no": 0, "range": "<50", "result": "185", "test_analytics": "high", "test_name": "SGPT (ALT)", "unit": "U/L"},
+                        {"page_no": 0, "range": "17-59", "result": "210", "test_analytics": "high", "test_name": "SGOT (AST)", "unit": "U/L"},
+                        {"page_no": 0, "range": "38-126", "result": "345", "test_analytics": "high", "test_name": "Alkaline Phosphatase", "unit": "U/L"},
+                        {"page_no": 0, "range": "0-55", "result": "128", "test_analytics": "high", "test_name": "GGT (Gamma GT)", "unit": "U/L"},
+                        {"page_no": 0, "range": "6.4-8.3", "result": "5.8", "test_analytics": "low", "test_name": "Total Protein", "unit": "g/dL"},
+                        {"page_no": 0, "range": "3.5-5.0", "result": "2.9", "test_analytics": "low", "test_name": "Albumin", "unit": "g/dL"},
+                        {"page_no": 0, "range": "2.0-3.5", "result": "2.9", "test_analytics": "normal", "test_name": "Globulin", "unit": "g/dL"},
+                        {"page_no": 1, "range": "0.66-1.25", "result": "1.8", "test_analytics": "high", "test_name": "Sr. Creatinine", "unit": "mg/dL"},
+                        {"page_no": 1, "range": "19-43", "result": "68", "test_analytics": "high", "test_name": "Blood Urea", "unit": "mg/dL"},
+                        {"page_no": 1, "range": "135-145", "result": "131", "test_analytics": "low", "test_name": "Serum Sodium", "unit": "mmol/L"},
+                        {"page_no": 1, "range": "3.5-5.1", "result": "5.8", "test_analytics": "high", "test_name": "Serum Potassium", "unit": "mmol/L"},
+                        {"page_no": 1, "range": "13-17", "result": "9.5", "test_analytics": "low", "test_name": "Hb", "unit": "gm/dL"}
+                    ]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            }
+        ],
+        "correlationId": "test_corr_003",
+        "documentId": "TEST_DOC_003",
+        "metaDetails": [
+            {"key": "claim_no", "value": "TEST-CLM-003"},
+            {"key": "nt_code", "value": "TEST-NT-003"},
+            {"key": "source_system", "value": "FASTTRACK"},
+            {"key": "DestinationIdentifier", "value": "stg-datalake"}
+        ],
+        "status": true,
+        "message": null
+    }
+}

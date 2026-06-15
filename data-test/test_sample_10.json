@@ -1,0 +1,52 @@
+{
+    "traceId": "test_trace_005_mno345",
+    "statusCode": 200,
+    "message": ["Success"],
+    "data": {
+        "responseDetails": [
+            {
+                "classifier": "lab_report",
+                "data": {
+                    "basic_info": {
+                        "uhid": "TEST-UHID-005",
+                        "age": "55Y",
+                        "bill_date": "2026-06-13",
+                        "gender": "M",
+                        "lab_or_hospital_name": "Apollo Diagnostics",
+                        "patient_name": "Venkatesh Rao",
+                        "reports_date": "13-06-2026"
+                    },
+                    "report_details": [
+                        {"page_no": 0, "range": "13-17", "result": "14.5", "test_analytics": "normal", "test_name": "HGB", "unit": "g/dL"},
+                        {"page_no": 0, "range": "4000-10000", "result": "7200", "test_analytics": "normal", "test_name": "WBC", "unit": "cells/cu.mm"},
+                        {"page_no": 0, "range": "150000-410000", "result": "225000", "test_analytics": "normal", "test_name": "PLT", "unit": "cells/cu.mm"},
+                        {"page_no": 0, "range": "40-50", "result": "43.5", "test_analytics": "normal", "test_name": "HCT", "unit": "%"},
+                        {"page_no": 0, "range": "70-110", "result": "310", "test_analytics": "high", "test_name": "Blood Sugar Fasting", "unit": "mg/dL"},
+                        {"page_no": 0, "range": "<5.7", "result": "8.2", "test_analytics": "high", "test_name": "HbA1c", "unit": "%"},
+                        {"page_no": 1, "range": "<200", "result": "265", "test_analytics": "high", "test_name": "Total Cholesterol", "unit": "mg/dL"},
+                        {"page_no": 1, "range": "<150", "result": "220", "test_analytics": "high", "test_name": "Triglycerides", "unit": "mg/dL"},
+                        {"page_no": 1, "range": ">40", "result": "35", "test_analytics": "low", "test_name": "HDL Cholesterol", "unit": "mg/dL"},
+                        {"page_no": 1, "range": "<100", "result": "186", "test_analytics": "high", "test_name": "LDL Cholesterol", "unit": "mg/dL"},
+                        {"page_no": 1, "range": "<5.0", "result": "7.57", "test_analytics": "high", "test_name": "Total Chol/HDL Ratio", "unit": "ratio"},
+                        {"page_no": 2, "range": "0.66-1.25", "result": "0.95", "test_analytics": "normal", "test_name": "Creatinine", "unit": "mg/dL"},
+                        {"page_no": 2, "range": "3.5-8.5", "result": "7.2", "test_analytics": "normal", "test_name": "Uric Acid", "unit": "mg/dL"},
+                        {"page_no": 2, "range": "0.55-2.00", "result": "4.85", "test_analytics": "high", "test_name": "TSH", "unit": "mIU/L"}
+                    ]
+                },
+                "status": "success",
+                "errorMessage": null,
+                "fileId": null
+            }
+        ],
+        "correlationId": "test_corr_005",
+        "documentId": "TEST_DOC_005",
+        "metaDetails": [
+            {"key": "claim_no", "value": "TEST-CLM-005"},
+            {"key": "nt_code", "value": "TEST-NT-005"},
+            {"key": "source_system", "value": "FASTTRACK"},
+            {"key": "DestinationIdentifier", "value": "stg-datalake"}
+        ],
+        "status": true,
+        "message": null
+    }
+}
