@@ -181,9 +181,8 @@ class SchemaManager:
     def _extract_medicine_type(self, med_name: str, dose: str, current_type: str) -> str:
         """Extracts medicine type (TAB, INJ, CAP, etc.) from the name or dose."""
         import re
-        med_type = str(current_type).strip().upper()
-        if med_type:
-            return med_type
+        if current_type and str(current_type).strip().upper() not in ("NONE", "NULL", "N/A"):
+            return str(current_type).strip().upper()
             
         name_upper = str(med_name).upper()
         # Common prefixes or standalone words
